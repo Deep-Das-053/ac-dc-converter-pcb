@@ -1,0 +1,22 @@
+# KiCad backups, caches, and temporary files
+*.bak
+*.bck
+*.kicad_pcb-bak
+*.kicad_sch-bak
+*-backups/
+fp-info-cache
+*.lck
+~*.lck
+*.000
+*.tmp
+
+# Exported manufacturing archives (distribute via GitHub Releases instead)
+*.zip
+gerbers/
+fabrication/
+
+# OS & Editor clutter
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
