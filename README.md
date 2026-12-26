@@ -42,10 +42,10 @@ The full sourcing CSV is available in [`AC-DC Converter/Manufacturing/BOM/AC-DC 
 ## Repository Structure
 
 ```text
-ac-dc-converter-pcb/
-├── README.md                  # Project documentation and build log
-├── .gitignore                 # Excludes EDA backups, caches, and raw Gerbers
-├── hardware/                  # Native schematic and PCB layout source files
-├── bom/
-│   └── AC-DC_Converter_BOM.csv  # PCB Bill of Materials
-└── images/                    # Schematic, PCB renders, and assembly photos
+├── AC-DC Converter/
+│   ├── KiCad/                     # Schematic, project, and 2-layer PCB layout
+│   └── Manufacturing/
+│       ├── BOM/                   # PCB Bill of Materials (CSV)
+│       └── Gerber and Drill Files/ # Verified fabrication archive (ZIP)
+├── .gitignore
+└── README.md
