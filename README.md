@@ -21,7 +21,7 @@ A compact, through-hole full-wave bridge rectifier and capacitive filter PCB des
 
 ## Bill of Materials (PCB Only)
 
-The full sourcing CSV is available in [`bom/AC-DC_Converter_BOM.csv`](bom/AC-DC_Converter_BOM.csv).
+The full sourcing CSV is available in [`AC-DC Converter/Manufacturing/BOM/AC-DC Converter.csv`](AC-DC%20Converter/Manufacturing/BOM/AC-DC%20Converter.csv).
 
 | Reference | Qty | Value / Part | Package / Footprint | Function |
 | :--- | :---: | :--- | :--- | :--- |
