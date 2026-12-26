@@ -53,6 +53,7 @@ The full sourcing CSV is available in [`AC-DC Converter/Manufacturing/BOM/AC-DC 
 
 ```text
 ├── AC-DC Converter/
+│   ├── Images/                    # 3D render, schematic, and 2D PCB layout
 │   ├── KiCad/                     # Schematic, project, and 2-layer PCB layout
 │   └── Manufacturing/
 │       ├── BOM/                   # PCB Bill of Materials (CSV)
