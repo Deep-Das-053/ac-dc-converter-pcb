@@ -38,6 +38,16 @@ The full sourcing CSV is available in [`AC-DC Converter/Manufacturing/BOM/AC-DC 
 * **Bench Testing Loads:** 100 Ω 5 W ceramic wirewound dummy-load resistors / 12 V brushed DC motor.
 
 ---
+## Design Visuals
+
+### 3D Model
+![3D Render of AC-DC Converter PCB](AC-DC%20Converter/Images/AC-DC%20Converter.png)
+
+### Schematic
+![AC-DC Converter Schematic](AC-DC%20Converter/Images/Schematic.jpg)
+
+### 2D PCB Layout
+![AC-DC Converter 2D PCB Layout](AC-DC%20Converter/Images/PCB.png)
 
 ## Repository Structure
 
